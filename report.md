@@ -65,4 +65,4 @@ Prompting fails mainly on decimal arithmetic (D-ADD 0%, D-SUB 16.7%), fraction s
 
 ## Conclusion
 
-> On the same 306-problem split, the best prompting strategy (Gemma tool use) reaches 79.4%, while LoRA SFT on 1,117 answer-verified programs reaches 90.9% (95.4% with a post-hoc formatter). Remaining errors are mostly about answer format; next steps are format-aware targets, self-consistency and DPO with `typical_errors`.
+> On the same 306-problem split, the best prompting strategy (Gemma tool use) reaches 79.4%, while LoRA SFT on 1,117 answer-verified programs reaches 90.9% (95.4% with a post-hoc formatter). Remaining errors are mostly about answer format; next steps are format-aware targets, self-consistency and DPO with typical_errors.
